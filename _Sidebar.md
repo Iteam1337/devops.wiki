@@ -1,4 +1,10 @@
-# Navigation
+# DevOps Thinking
 
-* Culture
 * Best practices
+* Culture
+
+# DevOps Tech
+
+* Docker Swarm
+* Kubernetes
+* OpenShift
