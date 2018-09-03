@@ -1,6 +1,6 @@
 # DevOps Thinking
 
-* Best practices
+* [Best practices]
 * Culture
 
 # DevOps Tech
