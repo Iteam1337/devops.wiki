@@ -1,10 +1,10 @@
 # DevOps Thinking
 
 * [Best practices](https://github.com/Iteam1337/devops/wiki/Best%20Practices)
-* Culture
+* [Culture](https://github.com/Iteam1337/devops/wiki/Culture)
 
 # DevOps Tech
 
-* Docker Swarm
-* Kubernetes
-* OpenShift
+* [Docker Swarm](https://github.com/Iteam1337/devops/wiki/Docker%20Swarm)
+* [Kubernetes](https://github.com/Iteam1337/devops/wiki/Kubernetes)
+* [OpenShift](https://github.com/Iteam1337/devops/wiki/OpenShift)
