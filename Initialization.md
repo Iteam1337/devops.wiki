@@ -54,3 +54,5 @@ Setup production environment | 4 h
 Setup automated builds and reporting | 4 h
 Setup backup to S3 | 2 h
 *Total estimate* | *20 h*
+
+## AWS cost
