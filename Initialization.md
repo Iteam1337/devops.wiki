@@ -9,6 +9,13 @@ An ideal project could look something like this.
 - DNS: AWS Route53
 - SSL: Let's Encrypt
 
+### Typical system built from scratch
+
+- 2x nodejs projects
+- 1x DB (postgres)
+- 1x ElasticSearch
+- 1x Kibana
+
 ## Init. checklists
 
 ### Customer
