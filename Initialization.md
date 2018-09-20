@@ -6,6 +6,31 @@ An ideal project could look something like this.
 - Software repository: Docker Hub
 - Hosting: Amazon Web Services
 - Orchestration: ContainerShip
-- DNS: AWS Route 53
+- DNS: AWS Route53
 - SSL: Let's Encrypt
 
+## Init. checklists
+
+### Customer
+
+```
+- [ ] Setup GitHub organization
+- [ ] Setup Docker Hub organization
+- [ ] Setup AWS organization
+- [ ] Setup ContainerShip organization
+- [ ] Enter payment details on each organization
+- [ ] Invite Iteam members to each organization
+- [ ] Order domain name via Route53 OR give Iteam access to other DNS zone edit
+- [ ] Configure external system to fetch backup files from S3
+```
+
+### Iteam
+
+```
+- [ ] Setup git repositories
+- [ ] Setup docker repositories
+- [ ] Setup nodes and network environments
+- [ ] Setup DNS records
+- [ ] Setup automated builds
+- [ ] Setup backups to S3
+```
