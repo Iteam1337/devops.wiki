@@ -44,9 +44,8 @@ An ideal project setup could look something like this.
 
 ## Time allocation
 
-|-|-|
-|AWS/Docker Hub/GitHub/ContainerShip|2 h|
-|-|-|
+AWS/Docker Hub/GitHub/ContainerShip | 2 h
+------------ | -------------
 - Team & access setup 2 h
 - Domain setup 2 h
 - Setup test/ci environment 4 h
