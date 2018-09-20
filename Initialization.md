@@ -1,6 +1,6 @@
 ## Project template
 
-An ideal project could look something like this.
+An ideal project setup could look something like this.
 
 - Code repository: GitHub
 - Software repository: Docker Hub
