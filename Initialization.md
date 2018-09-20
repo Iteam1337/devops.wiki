@@ -60,7 +60,7 @@ Setup backup to S3 | 2 h
 Typical cluster.
 
 Instance role | Instance type | Monthly cost
------------- | -------------
+------------ | ------------- | -------------
 Cluster manager | t2.large | $74
 Application host | t2.large | $74
 Database host | m4.large | $81
