@@ -2,6 +2,7 @@
 
 * [Best practices](https://github.com/Iteam1337/devops/wiki/Best%20Practices)
 * [Culture](https://github.com/Iteam1337/devops/wiki/Culture)
+* [Initialization](https://github.com/Iteam1337/devops/wiki/Initialization)
 
 ## DevOps Tech
 
