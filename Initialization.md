@@ -46,9 +46,13 @@ An ideal project setup could look something like this.
 
 AWS/Docker Hub/GitHub/ContainerShip | 2 h
 ------------ | -------------
-- Team & access setup 2 h
-- Domain setup 2 h
-- Setup test/ci environment 4 h
-- Setup production environment 4 h
-- Setup automated builds and reporting 4 h
+- Team & access setup | 2 h
+------------ | -------------
+- Domain setup | 2 h
+------------ | -------------
+- Setup test/ci environment | 4 h
+------------ | -------------
+- Setup production environment | 4 h
+------------ | -------------
+- Setup automated builds and reporting | 4 h
 
