@@ -66,4 +66,4 @@ Application host | t2.large | $74
 Database host | m4.large | $81
 Database mirror | m4.large | $81
 ElasticSearch host | m4.xlarge | $163
-  | *Total cost* | *$473*
+ &nbsp; | *Total cost* | *$473*
