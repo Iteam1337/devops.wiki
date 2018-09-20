@@ -52,4 +52,5 @@ Domain setup | 2 h
 Setup test/ci environment | 4 h
 Setup production environment | 4 h
 Setup automated builds and reporting | 4 h
-
+Setup backup to S3 | 2 h
+*Total estimate* | *20 h*
