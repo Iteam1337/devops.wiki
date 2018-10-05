@@ -9,7 +9,7 @@ Prerequisites:
 ## Creating a cluster in AWS through containership
 
 - Create an AWS Access Key ( AWS -> account -> Security Credentials -> access keys )
-- Create Cluster with AWS as provider in containership with created accessKey
+- Create Cluster with AWS as provider in containership with created accessKey ( we used 1 master and 2 workers for this cluster )
 - Connect to cluster ( use the "kubectl connection info" in the cluster overview in containership )
 
 ### Setup traefik for connecting to our services through http
